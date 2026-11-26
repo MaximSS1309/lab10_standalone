@@ -1,0 +1,49 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 8192880d8461ebc079c5f61d7e19c94b042e682bd449a3676b16f285a260966d
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2025-08-07
+Architecture: x64-windows
+Multi-Arch: same
+Abi: b1e4b2bd7b5915904091bf370ef4e6ab80090087b2188498561e94fe1bbf894e
+Status: install ok installed
+
+Package: gtest
+Version: 1.18.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 671c23fbc87314af08096eb0850462d942670e8ad943147f1643d7c70aa8bcef
+Description: Google Testing and Mocking Framework
+Status: install ok installed
+
+Package: sqlite3
+Version: 3.54.1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 46d88d14e12735bf9c3e12aa5588f726a3b1222aebdff299cc179d0ff1819299
+Description: SQLite is a software library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine.
+Default-Features: json1
+Status: install ok installed
+
+Package: sqlite3
+Feature: json1
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enable JSON functionality for sqlite3
+Status: install ok installed
+
+Package: sqlite-orm
+Version: 1.9.1
+Depends: sqlite3, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 84c0eceb6d7ed4b8ec1a76091aa72565d02cce72e80200d792cdb3ce677bc49d
+Description: SQLite ORM light header only library for modern C++
+Status: install ok installed
+

@@ -1,0 +1,10 @@
+D:\lab10_voting_patterns\src\main.cpp;D:\lab10_voting_patterns\build\VotingPatterns.dir\Debug\main.obj
+D:\lab10_voting_patterns\src\PatternsDemo.cpp;D:\lab10_voting_patterns\build\VotingPatterns.dir\Debug\PatternsDemo.obj
+D:\lab10_voting_patterns\src\VoteState.cpp;D:\lab10_voting_patterns\build\VotingPatterns.dir\Debug\VoteState.obj
+D:\lab10_voting_patterns\src\ShareStrategy.cpp;D:\lab10_voting_patterns\build\VotingPatterns.dir\Debug\ShareStrategy.obj
+D:\lab10_voting_patterns\src\VotingEvents.cpp;D:\lab10_voting_patterns\build\VotingPatterns.dir\Debug\VotingEvents.obj
+D:\lab10_voting_patterns\src\VoteWorkflowService.cpp;D:\lab10_voting_patterns\build\VotingPatterns.dir\Debug\VoteWorkflowService.obj
+D:\lab10_voting_patterns\src\ResultsService.cpp;D:\lab10_voting_patterns\build\VotingPatterns.dir\Debug\ResultsService.obj
+D:\lab10_voting_patterns\src\SQLiteRepositories.cpp;D:\lab10_voting_patterns\build\VotingPatterns.dir\Debug\SQLiteRepositories.obj
+D:\lab10_voting_patterns\src\SQLiteCandidateRepository.cpp;D:\lab10_voting_patterns\build\VotingPatterns.dir\Debug\SQLiteCandidateRepository.obj
+D:\lab10_voting_patterns\src\VotingFacade.cpp;D:\lab10_voting_patterns\build\VotingPatterns.dir\Debug\VotingFacade.obj

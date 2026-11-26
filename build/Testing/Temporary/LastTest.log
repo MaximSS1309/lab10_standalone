@@ -1,0 +1,105 @@
+Start testing: Nov 26 17:48 Фінляндія (зима)
+----------------------------------------------------------
+1/1 Testing: VotingTests
+1/1 Test: VotingTests
+Command: "D:/lab10_voting_patterns/build/Debug/VotingTests.exe"
+Directory: D:/lab10_voting_patterns/build
+"VotingTests" start time: Nov 26 17:48 Фінляндія (зима)
+Output:
+----------------------------------------------------------
+Running main() from C:\vcpkg\buildtrees\gtest\src\v1.18.0-e6987f02b9.clean\googletest\src\gtest_main.cc
+[==========] Running 33 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from StateTest
+[ RUN      ] StateTest.MainPathRegisteredVerifiedCounted
+[       OK ] StateTest.MainPathRegisteredVerifiedCounted (0 ms)
+[ RUN      ] StateTest.RejectFromRegisteredAndFromVerified
+[       OK ] StateTest.RejectFromRegisteredAndFromVerified (0 ms)
+[ RUN      ] StateTest.CountFromRegisteredIsForbiddenAndKeepsState
+[       OK ] StateTest.CountFromRegisteredIsForbiddenAndKeepsState (0 ms)
+[ RUN      ] StateTest.VerifyTwiceIsForbidden
+[       OK ] StateTest.VerifyTwiceIsForbidden (0 ms)
+[ RUN      ] StateTest.FinalStatesAllowNoOperations
+[       OK ] StateTest.FinalStatesAllowNoOperations (0 ms)
+[ RUN      ] StateTest.UnknownStatusIsRejectedByFactory
+[       OK ] StateTest.UnknownStatusIsRejectedByFactory (0 ms)
+[----------] 6 tests from StateTest (0 ms total)
+
+[----------] 6 tests from StrategyTest
+[ RUN      ] StrategyTest.AllAlgorithmsGiveSameShare
+[       OK ] StrategyTest.AllAlgorithmsGiveSameShare (0 ms)
+[ RUN      ] StrategyTest.ZeroTotalGivesZero
+[       OK ] StrategyTest.ZeroTotalGivesZero (0 ms)
+[ RUN      ] StrategyTest.ZeroCandidateVotesGivesZero
+[       OK ] StrategyTest.ZeroCandidateVotesGivesZero (0 ms)
+[ RUN      ] StrategyTest.InvalidInputThrows
+[       OK ] StrategyTest.InvalidInputThrows (0 ms)
+[ RUN      ] StrategyTest.FactoryCreatesDifferentStrategies
+[       OK ] StrategyTest.FactoryCreatesDifferentStrategies (0 ms)
+[ RUN      ] StrategyTest.ResultsServiceSwitchesStrategyAtRuntime
+[       OK ] StrategyTest.ResultsServiceSwitchesStrategyAtRuntime (0 ms)
+[----------] 6 tests from StrategyTest (0 ms total)
+
+[----------] 7 tests from ObserverTest
+[ RUN      ] ObserverTest.AllSubscribersReceiveEvent
+[       OK ] ObserverTest.AllSubscribersReceiveEvent (0 ms)
+[ RUN      ] ObserverTest.UnsubscribedObserverStopsReceiving
+[       OK ] ObserverTest.UnsubscribedObserverStopsReceiving (0 ms)
+[ RUN      ] ObserverTest.SubscriptionPerEventType
+[       OK ] ObserverTest.SubscriptionPerEventType (0 ms)
+[ RUN      ] ObserverTest.DuplicateSubscriptionDeliversOnce
+[       OK ] ObserverTest.DuplicateSubscriptionDeliversOnce (0 ms)
+[ RUN      ] ObserverTest.DestroyedObserverIsSkippedSafely
+[       OK ] ObserverTest.DestroyedObserverIsSkippedSafely (0 ms)
+[ RUN      ] ObserverTest.FailingObserverDoesNotBlockOthers
+[       OK ] ObserverTest.FailingObserverDoesNotBlockOthers (0 ms)
+[ RUN      ] ObserverTest.StatisticsObserverCountsEvents
+[       OK ] ObserverTest.StatisticsObserverCountsEvents (0 ms)
+[----------] 7 tests from ObserverTest (0 ms total)
+
+[----------] 7 tests from WorkflowTest
+[ RUN      ] WorkflowTest.RegisterWritesHistoryAndPublishesEvent
+[       OK ] WorkflowTest.RegisterWritesHistoryAndPublishesEvent (0 ms)
+[ RUN      ] WorkflowTest.InvalidRegistrationIsRejected
+[       OK ] WorkflowTest.InvalidRegistrationIsRejected (0 ms)
+[ RUN      ] WorkflowTest.WithdrawnCandidateCannotReceiveVotes
+[       OK ] WorkflowTest.WithdrawnCandidateCannotReceiveVotes (0 ms)
+[ RUN      ] WorkflowTest.VerificationPublishesCompletionEvent
+[       OK ] WorkflowTest.VerificationPublishesCompletionEvent (0 ms)
+[ RUN      ] WorkflowTest.CountingDoesNotPublishVerificationEvent
+[       OK ] WorkflowTest.CountingDoesNotPublishVerificationEvent (0 ms)
+[ RUN      ] WorkflowTest.InvalidTransitionChangesNothing
+[       OK ] WorkflowTest.InvalidTransitionChangesNothing (0 ms)
+[ RUN      ] WorkflowTest.UnknownVoteThrowsNotFound
+[       OK ] WorkflowTest.UnknownVoteThrowsNotFound (0 ms)
+[----------] 7 tests from WorkflowTest (0 ms total)
+
+[----------] 7 tests from IntegrationTest
+[ RUN      ] IntegrationTest.StateChangeAndHistoryArePersisted
+[       OK ] IntegrationTest.StateChangeAndHistoryArePersisted (3 ms)
+[ RUN      ] IntegrationTest.FailedHistoryWriteRollsBackStatusChange
+[       OK ] IntegrationTest.FailedHistoryWriteRollsBackStatusChange (2 ms)
+[ RUN      ] IntegrationTest.FailedRegistrationLeavesNoVote
+[       OK ] IntegrationTest.FailedRegistrationLeavesNoVote (1 ms)
+[ RUN      ] IntegrationTest.InvalidTransitionIsNotPersisted
+[       OK ] IntegrationTest.InvalidTransitionIsNotPersisted (1 ms)
+[ RUN      ] IntegrationTest.JournalObserverStoresEventsAndCanBeDetached
+[       OK ] IntegrationTest.JournalObserverStoresEventsAndCanBeDetached (2 ms)
+[ RUN      ] IntegrationTest.SharesUseOnlyCountedVotesAndSwitchStrategy
+[       OK ] IntegrationTest.SharesUseOnlyCountedVotesAndSwitchStrategy (4 ms)
+[ RUN      ] IntegrationTest.ForeignKeyRejectsHistoryForMissingVote
+[       OK ] IntegrationTest.ForeignKeyRejectsHistoryForMissingVote (1 ms)
+[----------] 7 tests from IntegrationTest (18 ms total)
+
+[----------] Global test environment tear-down
+[==========] 33 tests from 5 test suites ran. (20 ms total)
+[  PASSED  ] 33 tests.
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"VotingTests" end time: Nov 26 17:48 Фінляндія (зима)
+"VotingTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 26 17:48 Фінляндія (зима)

@@ -1,0 +1,5 @@
+D:/lab10_voting_patterns/build/CMakeFiles/VotingPatterns.dir
+D:/lab10_voting_patterns/build/CMakeFiles/VotingTests.dir
+D:/lab10_voting_patterns/build/CMakeFiles/RUN_TESTS.dir
+D:/lab10_voting_patterns/build/CMakeFiles/ALL_BUILD.dir
+D:/lab10_voting_patterns/build/CMakeFiles/ZERO_CHECK.dir
